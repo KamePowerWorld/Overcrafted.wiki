@@ -49,7 +49,7 @@ UIの説明は以下の通りとなります。<br>
 <img src="https://github.com/KamePowerWorld/Overcrafted/assets/39122497/a9f124da-85dd-405b-8e16-76f305285133" width="640px">
 <img src="https://github.com/KamePowerWorld/Overcrafted/assets/39122497/54fa8998-3f5a-4ce3-81cf-6715e0b1dc3c" width="640px">
 <img src="https://github.com/KamePowerWorld/Overcrafted/assets/39122497/9aab7000-fbef-47b9-9251-263a5af6f676" width="640px">
-<img src="https://github.com/KamePowerWorld/Overcrafted/assets/39122497/e22092eb-7188-484d-9330-ce9927b1e75a" width="640px">
+<img src="https://github.com/KamePowerWorld/Overcrafted/assets/39122497/e22092eb-7188-484d-9330-ce9927b1e75a" width="640px"><br>
 この他にも多数ありますが、ステージ進行による難易度の急激な上昇を避けたいという考えがあったので、オミットしました<br>
 
 ***
